@@ -4,3 +4,8 @@ allowBuilds:
   esbuild: true
   workerd: true
   sharp: false
+
+# Security: patched transitive versions within the same major (see PR notes).
+overrides:
+  ws: ^8.23.0
+  sharp: 0.35.5
