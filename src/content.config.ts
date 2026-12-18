@@ -1,4 +1,5 @@
-import { defineCollection, z } from "astro:content";
+import { defineCollection } from "astro:content";
+import { z } from "astro/zod";
 import { glob } from "astro/loaders";
 
 // One article = one folder: src/content/blog/{topic}/{locale}.md. The topic is the URL slug in every language;
